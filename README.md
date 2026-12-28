@@ -4,7 +4,7 @@
 
 📍 Chennai, India
 
-I'm a third-year B.E. Electronics and Communication Engineering student at B.S. Abdur Rahman Crescent Institute of Science and Technology, interested in Embedded Systems, Digital Electronics, Microcontrollers and Internet of Things (IoT).
+I'm a third-year B.Tech. Electronics and Communication Engineering student at B.S. Abdur Rahman Crescent Institute of Science and Technology, interested in Embedded Systems, Digital Electronics, Microcontrollers and Internet of Things (IoT).
 
 I enjoy exploring how hardware and software work together to develop practical solutions to real-world engineering problems.
 
