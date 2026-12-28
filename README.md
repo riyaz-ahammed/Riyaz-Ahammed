@@ -1,4 +1,4 @@
-# Hi, I'm Riyaz Ahammed M. A. 👋
+# Hi, I'm Riyaz Ahammed M. A. 
 
 ### ECE Student
 
