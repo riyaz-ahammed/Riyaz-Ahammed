@@ -1,6 +1,6 @@
 # Hi, I'm Riyaz Ahammed M. A. 👋
 
-### Electronics and Communication Engineering Student
+### ECE Student
 
 📍 Chennai, India
 
